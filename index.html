@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InternMeets | Sign In</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="main-wrapper">
+    <!-- Left Side: Branding -->
+    <section class="branding-panel">
+      <div class="branding-header">
+        <img src="assets/logo.png" class="logo" alt="InternMeets Logo" />
+        <img src="assets/user-add-01.png" class="user-icon" alt="User Icon" />
+        <h2>Sign Up and Come On in.</h2>
+        <p>Sign in is simple, free & fast and discover your role fit for you.</p>
+      </div>
+
+      <!-- Decorative illustrations -->
+      <img src="assets/Searching-for-files-in-digital-folder.png" class="deco magnifier" alt="Magnifier" />
+      <img src="assets/Searching-for-information-in-folder.png" class="deco question-folder" alt="Question Folder" />
+      <img src="assets/Coding-window-and-programming-languages.png" class="deco tech-stack" alt="Tech Stack" />
+      <img src="assets/left-illustration.png" class="deco bottom-ui" alt="Bottom Illustration" />
+    </section>
+
+    <!-- Right Side: Login -->
+    <section class="login-panel">
+      <nav class="auth-nav">
+        Already have an account? Are you Faculty? <a href="#">Log in</a>
+      </nav>
+
+      <div class="login-container">
+        <img src="assets/cancel-circle.png" class="close-btn" alt="Close" />
+        <div class="login-card">
+          <h2>Enter your details to Log in</h2>
+          <span class="sub-text">Select who you are</span>
+
+          <div class="role-switcher">
+            <button class="active" id="btn-candidate">Candidate</button>
+            <button id="btn-employer">Employer</button>
+          </div>
+
+          <form id="loginForm">
+            <div class="input-box">
+              
+              <div class="input-box">
+  <div class="field-row">
+    <img src="assets/smart-phone-01.png" class="icon" alt="Mobile Icon" />
+    <div class="input-stack">
+      <label>Enter Your Mobile Number</label>
+      <input type="text" value="86764748454" />
+    </div>
+  </div>
+</div>
+
+    <div class="input-box">
+    <div class="field-row">
+    <img src="assets/square-lock-password.png" class="icon" alt="Lock Icon" />
+    <div class="input-stack">
+      
+      <input type="password" id="password" placeholder="Enter Your Password" />
+    </div>
+    <img src="assets/view-off.png" class="eye-toggle" id="eyeIcon" alt="Toggle Password" />
+    </div>
+</div>
+            <div class="action-row">
+              <a href="#" class="forgot-link">Forgot Password?</a>
+              <button type="submit" class="submit-btn">Log in</button>
+            </div>
+          </form>
+
+          <p class="register-text">Don't have an account? <a href="#">Register Now</a></p>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
